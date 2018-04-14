@@ -20,4 +20,4 @@ A: text-encoding 使用的是 GB 18030-2005，而酷 Q 使用 GB 18030-2000。
 
 Q: 为何无法正常处理酷 Q 接收的图片？
 
-A: 请检查 coolqCache 的设定。Windows 下请特别注意 js 转义，如「C:\CoolQ\data」要写为「C:\\CoolQ\\data」（「\」转义为「\\」）。
+A: 请检查 coolqCache 的设定。Windows 下请特别注意 js 转义，如「C:\CoolQ\data」要写为「C:\\\CoolQ\\\data」（「\」转义为「\\\」）。
